@@ -151,16 +151,6 @@ My experience spans Full Stack Development, Web Development, UI/UX Design, Pytho
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=monishalakshmanan173-coder&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
